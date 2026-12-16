@@ -1,0 +1,53 @@
+Personal Financial Overview
+
+Project Introduction
+
+Personal Financial Overview is an Excel-based data analysis project that focuses on understanding personal income, expenses, savings, donations and borrowing patterns over six years (2021–2026).
+
+Project Objective
+
+The objective of this project is to analyze financial transactions and understand how money is earned, spent, saved and distributed across different categories.
+
+Tools Used
+
+- Microsoft Excel
+
+Dataset
+
+The dataset contains personal financial transactions with details such as:
+
+- Date / Year
+- Category
+- Category Type
+- Amount
+- Payment Method
+
+Key Performance Indicators (KPIs)
+
+- Total Income
+- Total Expenses
+- Total Savings
+- Total Donations
+- Total Borrowed
+
+Analysis Performed
+
+1. Year-wise income and expense analysis.
+2. Expense category contribution analysis.
+3. Payment method distribution.
+4. Income versus savings analysis.
+5. Financial trends across six years.
+
+Project Deliverables
+
+- Original transaction dataset.
+- Business questions.
+- Excel analysis and interactive dashboard.
+- Project explanation video.
+
+LinkedIn Project Explanation Video:
+https://lnkd.in/p/dinqFu9F
+
+Conclusion
+
+This project demonstrates how Microsoft Excel can be used to organize financial data, perform analysis and present meaningful information through an interactive report.
